@@ -1,0 +1,111 @@
+<table>
+ <thead>
+  <tr>
+   <th style="text-align:left;"> id </th>
+   <th style="text-align:left;"> submission_type </th>
+   <th style="text-align:left;"> answer </th>
+  </tr>
+ </thead>
+<tbody>
+  <tr>
+   <td style="text-align:left;"> tutorial-id </td>
+   <td style="text-align:left;"> none </td>
+   <td style="text-align:left;"> biol603-module2-tutorial2 </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> posix-1 </td>
+   <td style="text-align:left;"> exercise </td>
+   <td style="text-align:left;"> birdcounts$startDate &lt;- as.POSIXct(birdcounts$startDate, tz = "America/Denver")
+  
+class(birdcounts$startDate)
+head(birdcounts$startDate) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> dplyr-2 </td>
+   <td style="text-align:left;"> exercise </td>
+   <td style="text-align:left;"> birdcounts %&gt;% filter(scientificName =="Junco hyemalis") </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> dplyr-3 </td>
+   <td style="text-align:left;"> exercise </td>
+   <td style="text-align:left;"> birdcounts %&gt;%
+slice(100:110) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> dplyr-4 </td>
+   <td style="text-align:left;"> exercise </td>
+   <td style="text-align:left;"> birdcounts %&gt;%
+slice_min(observerDistance, n=5) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> dplyr-5 </td>
+   <td style="text-align:left;"> exercise </td>
+   <td style="text-align:left;"> birdcounts %&gt;%
+slice_max(observerDistance, n=5) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> dplyr-6 </td>
+   <td style="text-align:left;"> exercise </td>
+   <td style="text-align:left;"> birdcounts %&gt;%
+slice_sample(n=10) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> dplyr-7 </td>
+   <td style="text-align:left;"> exercise </td>
+   <td style="text-align:left;"> birdcounts %&gt;%
+slice_sample(n=10) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> dplyr-8 </td>
+   <td style="text-align:left;"> exercise </td>
+   <td style="text-align:left;"> birdcounts %&gt;%
+select(family) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> dplyr-9 </td>
+   <td style="text-align:left;"> exercise </td>
+   <td style="text-align:left;"> birdcounts %&gt;%
+select(family:detectionMethod) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> dplyr-10 </td>
+   <td style="text-align:left;"> exercise </td>
+   <td style="text-align:left;"> birdcounts %&gt;%
+select(!namedLocation:siteID) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> dplyr-11 </td>
+   <td style="text-align:left;"> exercise </td>
+   <td style="text-align:left;"> rename(birdcounts, visual_Confirmation = visualConfirmation) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> dplyr-12 </td>
+   <td style="text-align:left;"> exercise </td>
+   <td style="text-align:left;"> lookup &lt;- c(vC = "visualConfirmation", pID = "pointID", dID = "domainID")
+rename(birdcounts, all_of(lookup)) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> dplyr-13 </td>
+   <td style="text-align:left;"> exercise </td>
+   <td style="text-align:left;"> birdcounts %&gt;%
+relocate(visualConfirmation) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> dplyr-14 </td>
+   <td style="text-align:left;"> exercise </td>
+   <td style="text-align:left;"> birdcounts %&gt;%
+relocate(boutNumber, .before = eventID) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> dplyr-15 </td>
+   <td style="text-align:left;"> exercise </td>
+   <td style="text-align:left;"> birdcounts %&gt;%
+relocate(startDate, .after=plotType) </td>
+  </tr>
+  <tr>
+   <td style="text-align:left;"> minutes </td>
+   <td style="text-align:left;"> question </td>
+   <td style="text-align:left;"> 150 </td>
+  </tr>
+</tbody>
+</table>
